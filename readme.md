@@ -1,11 +1,9 @@
 # Semiconductor Manufacturing Yield Prediction
 
 ## 📌 Project Overview
-This repository contains **Capstone Project 2**, completed as part of the **Corizo Industrial Training / Internship Program**. The project focuses on building a **machine learning–based classification system** to predict **Pass/Fail yield outcomes** in a **semiconductor manufacturing process** using high-dimensional sensor data.
+This repository contains **Semiconductor Manufacturing Yield Prediction**, completed as part major project of the **Corizo Industrial Training / Internship Program**. The project focuses on building a **machine learning–based classification system** to predict **Pass/Fail yield outcomes** in a **semiconductor manufacturing process** using high-dimensional sensor data.
 
 Modern semiconductor manufacturing generates hundreds of sensor signals per production entity. However, not all signals contribute meaningfully to yield prediction. This project applies **data analysis, feature engineering, and multiple supervised learning models** to identify critical signals and build an optimized predictive model.
-
----
 
 ## 🎯 Problem Statement
 In semiconductor manufacturing:
@@ -18,8 +16,6 @@ The objective is to:
 - Reduce dimensionality and noise
 - Improve process understanding and downstream yield
 
----
-
 ## 📂 Dataset Description
 - **Dataset name:** `sensor-data.csv`
 - **Shape:** 1567 rows × 592 columns
@@ -29,8 +25,6 @@ The objective is to:
   - `1` → Fail
 - Each row represents one production entity at a specific test timestamp
 
----
-
 ## 🧠 Project Objectives
 - Explore and understand high-dimensional industrial sensor data
 - Perform robust **data cleansing and preprocessing**
@@ -38,8 +32,6 @@ The objective is to:
 - Address **class imbalance** using SMOTE
 - Train, tune, and compare multiple ML models
 - Select and save the best-performing model
-
----
 
 ## 🛠️ Tech Stack & Tools
 - **Language:** Python
@@ -50,8 +42,6 @@ The objective is to:
   - Scikit-learn
   - Imbalanced-learn (SMOTE)
   - Joblib / Pickle (Model saving)
-
----
 
 ## Project Workflow
 
@@ -88,7 +78,6 @@ The following supervised learning models were implemented:
 - Comparison of training and testing accuracy across models
 - Selection of the **best-performing model** based on generalization performance
 - Model persistence for future inference
----
 
 ## 📊 Key Results
 - Successfully handled high-dimensional industrial data
