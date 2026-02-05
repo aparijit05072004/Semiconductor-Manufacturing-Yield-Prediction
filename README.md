@@ -1,1 +1,0 @@
-# Semiconductor-Manufacturing-Yield-Prediction
