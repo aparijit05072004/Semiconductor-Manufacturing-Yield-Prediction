@@ -1,4 +1,4 @@
-# Semiconductor Manufacturing Yield Prediction (Capstone Project 2)
+# Semiconductor Manufacturing Yield Prediction
 
 ## 📌 Project Overview
 This repository contains **Capstone Project 2**, completed as part of the **Corizo Industrial Training / Internship Program**. The project focuses on building a **machine learning–based classification system** to predict **Pass/Fail yield outcomes** in a **semiconductor manufacturing process** using high-dimensional sensor data.
