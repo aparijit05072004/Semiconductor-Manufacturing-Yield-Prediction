@@ -53,55 +53,41 @@ The objective is to:
 
 ---
 
-## 🔄 Project Workflow
+## Project Workflow
 
-### 1️⃣ Data Import & Exploration
+### 1. Data Import & Exploration
 - Dataset loading and inspection
 - Shape, data types, and missing value analysis
 
-### 2️⃣ Data Cleansing
+### 2. Data Cleansing
 - Missing value treatment
 - Dropping irrelevant or constant features
 - Logical and functional assumptions applied
 
-### 3️⃣ Exploratory Data Analysis (EDA)
+### 3. Exploratory Data Analysis (EDA)
 - Statistical summary of features
 - **Univariate analysis:** Distribution of individual features
 - **Bivariate analysis:** Feature vs target relationships
 - **Multivariate analysis:** Correlation and dimensional insights
 
-### 4️⃣ Data Preprocessing
+### 4. Data Preprocessing
 - Separation of predictors and target variable
 - Handling class imbalance using **SMOTE**
 - Train-test split
 - Feature standardization
 - Statistical comparison between train, test, and original data
 
-### 5️⃣ Model Training & Evaluation
+### 5. Model Training & Evaluation
 The following supervised learning models were implemented:
 - **Logistic Regression**
 - **Support Vector Machine (SVM)**
 - **Random Forest Classifier**
 - **Naive Bayes**
 
-For each model:
-- Cross-validation applied
-- Hyperparameter tuning using **GridSearchCV**
-- Performance evaluated using:
-  - Accuracy
-  - Precision, Recall, F1-score
-  - Classification report
-
-### 6️⃣ Model Comparison & Selection
+### 6. Model Comparison & Selection
 - Comparison of training and testing accuracy across models
 - Selection of the **best-performing model** based on generalization performance
 - Model persistence for future inference
-
-### 7️⃣ Conclusion & Insights
-- Identification of key contributing features
-- Impact of dimensionality reduction and balancing techniques
-- Business and process-level implications for semiconductor manufacturing
-
 ---
 
 ## 📊 Key Results
@@ -110,54 +96,4 @@ For each model:
 - Balanced dataset significantly improved minority-class detection
 - Random Forest / SVM achieved superior performance compared to baseline models
 
----
-
-## 💾 Saved Model
-The final selected model is saved and can be reused for:
-- Future yield prediction
-- Integration into production monitoring systems
-
----
-
-## 🚀 How to Run the Project
-1. Clone this repository:
-```bash
-git clone https://github.com/your-username/your-repo-name.git
-```
-2. Open the notebook in **Google Colab** or **Jupyter Notebook**
-3. Install required dependencies (if needed)
-4. Run all cells sequentially
-
----
-
-## 📁 Repository Structure
-```
-├── Capstone2.ipynb
-├── sensor-data.csv
-├── saved_model.pkl
-├── README.md
-```
-
----
-
-## 📌 Learning Outcomes
-- Practical experience with **industrial ML datasets**
-- Hands-on exposure to **feature selection and dimensionality challenges**
-- End-to-end ML pipeline development
-- Model optimization and evaluation skills
-
----
-
-## 👤 Author
-**Aparijit Chakraborty**  
-Machine Learning | Data Science | Industrial Analytics
-
----
-
-## 📜 License
-This project is for **academic and educational purposes** only.
-
----
-
-⭐ *If you find this project useful, feel free to star the repository!*
 
